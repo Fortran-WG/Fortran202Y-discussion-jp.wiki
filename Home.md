@@ -6,7 +6,7 @@
 * ISO/IEC JTC 1/SC 22/WG 5（通称 WG5）の活動に協力して，Fortran国際規格を作成する。
 * Fortran国際規格のJIS化を計画し推進する。
 
-最新のFortran国際規格 Fortran 2023 は今年中に発行される予定ですが，WG5では次の国際規格Fortran 202Y（仮称）に向けた検討が進められています。WG5の了承が得られたので，今まさに議論されている内容を，日本語の解説を加えてGitHub Discussionsに公開していきます。URLはこちらです。
+最新のFortran国際規格は2023年11月に発行された Fortran 2023 ですが，WG5では次の国際規格Fortran 202Y（仮称）に向けた検討が進められています。WG5の了承が得られたので，今まさに議論されている内容を，日本語の解説を加えてGitHub Discussionsに公開していきます。URLはこちらです。
 
 [Fortran-WG/Fortran202Y-discussion-jp/discussions](https://github.com/Fortran-WG/Fortran202Y-discussion-jp/discussions)
 
