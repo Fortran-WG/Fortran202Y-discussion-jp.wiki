@@ -1,6 +1,6 @@
 # Fortran 202Y規格について議論しよう
 
-*情報処理学会 情報規格調査会 SC 22/Fortran WG小委員会， 2024年1月10日*
+*情報処理学会 情報規格調査会 SC 22/Fortran WG小委員会， 2024年1月24日*
 
 我々Fortran WGは，主に次のような活動を行っている小さな組織です。
 * ISO/IEC JTC 1/SC 22/WG 5（通称 WG5）の活動に協力して，Fortran国際規格を作成する。
@@ -16,7 +16,7 @@
 
 なお，Discussionsの内容は世界中に公開されています。Discussionsに投稿する際には，
 [GitHubコミュニティガイドライン](https://docs.github.com/ja/site-policy/github-terms/github-community-guidelines) 及び [GitHub利用規約](https://docs.github.com/ja/site-policy/acceptable-use-policies/github-acceptable-use-policies)に従い，
-他者の権利侵害や自組織の情報漏洩を起こさぬよう，十分に注意してください。
+他者の権利侵害，自組織の情報漏洩などを起こすことのないよう，十分にご注意ください。
 
 このページの内容は随時更新します。
 
